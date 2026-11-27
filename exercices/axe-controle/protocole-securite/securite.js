@@ -16,6 +16,11 @@ export function validateEnergy(energy) {
 /**
  * Vérifie une énergie sans propager l'exception.
  */
+/**
+ *
+ * @param {*} energy
+ * @returns
+ */
 export function safeEnergyCheck(energy) {
   // TODO
   let das;
@@ -30,6 +35,11 @@ export function safeEnergyCheck(energy) {
 
 /**
  * Valide un code de porte autorisé.
+ */
+/**
+ *
+ * @param {*} code
+ * @returns
  */
 export function validateGateCode(code) {
   // TODO
@@ -52,6 +62,11 @@ export function validateGateCode(code) {
 /**
  * Vérifie un code de porte sans propager l'exception.
  */
+/**
+ *
+ * @param {*} code
+ * @returns
+ */
 export function safeGateCheck(code) {
   // TODO
   try {
@@ -65,6 +80,11 @@ export function safeGateCheck(code) {
 /**
  * Compte les tentatives valides représentées par `A` ou `B`.
  */
+/**
+ *
+ * @param {*} text
+ * @returns
+ */
 export function countValidAttempts(text) {
   // TODO
   let a = 0;
@@ -77,6 +97,11 @@ export function countValidAttempts(text) {
 
 /**
  * Compte les tentatives effectuées jusqu'au troisième `X` ou à la fin.
+ */
+/**
+ *
+ * @param {*} sequence
+ * @returns
  */
 export function attemptsBeforeLock(sequence) {
   // TODO
