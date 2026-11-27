@@ -5,4 +5,5 @@
  */
 export function formatResult(name, value) {
   // TODO
+  return `${name} : ${value}`;
 }
