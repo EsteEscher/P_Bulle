@@ -31,6 +31,12 @@ export function artifactLabel(artifact) {
 /**
  * Crée une copie d'un artefact avec une puissance augmentée.
  */
+/**
+ * 
+ * @param {*} artifact 
+ * @param {*} bonus 
+ * @returns 
+ */
 export function upgradeArtifact(artifact, bonus) {
   // TODO
   return { ...artifact, power: artifact.power + bonus };
@@ -52,6 +58,11 @@ export function archiveArtifact(artifact) {
 /**
  * Convertit un artefact en chaîne JSON.
  */
+/**
+ * 
+ * @param {*} artifact 
+ * @returns 
+ */
 export function toJson(artifact) {
   // TODO
   return JSON.stringify(artifact);
@@ -59,6 +70,11 @@ export function toJson(artifact) {
 
 /**
  * Recrée un artefact à partir d'une chaîne JSON.
+ */
+/**
+ * 
+ * @param {*} text 
+ * @returns 
  */
 export function fromJson(text) {
   // TODO
