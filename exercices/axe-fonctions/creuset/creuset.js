@@ -1,19 +1,42 @@
 // @ts-check
 
+import { averageFragments, sumFragments } from "../fragments-energie/fragments";
+
 // TODO : importer sumFragments et averageFragments depuis ../fragments-energie/fragments.js
 
 /**
  * Crée une formule à partir d'un nom et d'un nombre variable d'ingrédients.
  */
+/**
+ *
+ * @param {*} name
+ * @param  {...any} ingredients
+ * @returns
+ */
 export function createFormula(name, ...ingredients) {
   // TODO
+  return {
+    name,
+    ingredients,
+    energy: sumFragments(...ingredients),
+  };
 }
 
 /**
  * Répartit une énergie en parts égales.
  */
+/**
+ *
+ * @param {*} energy
+ * @param {*} parts
+ * @returns
+ */
 export function splitEnergy(energy, parts) {
   // TODO
+  return {
+    share: (energy - (energy % parts)) / parts,
+    remainder: energy % parts,
+  };
 }
 
 /**
@@ -21,6 +44,16 @@ export function splitEnergy(energy, parts) {
  */
 export function analyzeFormula(formula) {
   // TODO
+  let min = 0;
+  let max = 0;
+  const object = {
+    name: formula.name,
+    count:
+    min:
+    max:
+    average:
+  };
+  return object;
 }
 
 /**

@@ -13,7 +13,7 @@ import { calculateEnergy, multiplyEnergy } from "./energie";
  * @param {*} name
  * @param {*} base
  * @param {*} bonus
- * @returns
+ * @returns {string}
  */
 export function createSynthesis(name, base, bonus = 0) {
   // TODO
@@ -29,7 +29,7 @@ export function createSynthesis(name, base, bonus = 0) {
  * @param {*} name
  * @param {*} base
  * @param {*} factor
- * @returns
+ * @returns {string}
  */
 export function createBoostedSynthesis(name, base, factor = 2) {
   // TODO
