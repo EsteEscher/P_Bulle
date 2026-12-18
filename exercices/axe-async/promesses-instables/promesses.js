@@ -50,6 +50,11 @@ export function checkTemporalCode(code) {
 /**
  * Prépare un message à partir d'un signal asynchrone.
  */
+/**
+ *
+ * @param {*} message
+ * @returns
+ */
 export function prepareMessage(message) {
   // TODO
   return createSignal(message).then(() => `Signal : ${message}`);
@@ -58,6 +63,12 @@ export function prepareMessage(message) {
 /**
  * Vérifie un code et transforme un rejet en message de refus.
  */
+/**
+ *
+ * @param {*} code
+ * @returns
+ */
 export function safeTemporalCode(code) {
   // TODO
+  return checkTemporalCode(code).catch(() => "Code refusé");
 }
