@@ -3,6 +3,11 @@
 /**
  * Charge un fragment fourni par une fonction asynchrone.
  */
+/**
+ *
+ * @param {*} loader
+ * @returns
+ */
 export async function loadFragment(loader) {
   // TODO
   const async = await loader();
@@ -12,6 +17,11 @@ export async function loadFragment(loader) {
 /**
  * Charge un fragment et construit son message de statut.
  */
+/**
+ *
+ * @param {*} loader
+ * @returns
+ */
 export async function fragmentStatus(loader) {
   // TODO
   const async = await loader();
@@ -20,6 +30,11 @@ export async function fragmentStatus(loader) {
 
 /**
  * Charge un fragment et gère une éventuelle erreur.
+ */
+/**
+ *
+ * @param {*} loader
+ * @returns
  */
 export async function safeLoad(loader) {
   // TODO
@@ -34,6 +49,12 @@ export async function safeLoad(loader) {
 /**
  * Charge deux fragments successivement.
  */
+/**
+ *
+ * @param {*} firstLoader
+ * @param {*} secondLoader
+ * @returns
+ */
 export async function loadSequence(firstLoader, secondLoader) {
   // TODO
   const async1 = await firstLoader();
@@ -43,6 +64,11 @@ export async function loadSequence(firstLoader, secondLoader) {
 
 /**
  * Vérifie l'état d'un portail distant et gère les erreurs.
+ */
+/**
+ *
+ * @param {*} loader
+ * @returns
  */
 export async function openPortal(loader) {
   // TODO
