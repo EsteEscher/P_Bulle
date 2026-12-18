@@ -5,6 +5,8 @@
  */
 export async function loadFragment(loader) {
   // TODO
+  const async = await loader();
+  return async;
 }
 
 /**
@@ -12,6 +14,8 @@ export async function loadFragment(loader) {
  */
 export async function fragmentStatus(loader) {
   // TODO
+  const async = await loader();
+  return `Fragment reçu : ${async}`;
 }
 
 /**
@@ -19,6 +23,12 @@ export async function fragmentStatus(loader) {
  */
 export async function safeLoad(loader) {
   // TODO
+  try {
+    const async = await loader();
+    return async;
+  } catch {
+    return "Fragment indisponible";
+  }
 }
 
 /**
@@ -26,6 +36,9 @@ export async function safeLoad(loader) {
  */
 export async function loadSequence(firstLoader, secondLoader) {
   // TODO
+  const async1 = await firstLoader();
+  const async2 = await secondLoader();
+  return [async1, async2];
 }
 
 /**
@@ -33,4 +46,10 @@ export async function loadSequence(firstLoader, secondLoader) {
  */
 export async function openPortal(loader) {
   // TODO
+  try {
+    const async = await loader();
+    return async ? "Portail ouvert" : "Portail fermé";
+  } catch {
+    return "Erreur temporelle";
+  }
 }
